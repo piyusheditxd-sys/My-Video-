@@ -1,0 +1,116 @@
+Bilkul ✅ ye lo aapka ready-to-use HTML code
+Isme:
+
+✔ Pehle password maangega
+✔ Correct password pe hi video play hoga
+✔ Aapke video ka naam bhi maine set kar diya hai
+
+Aap bas isko copy karke video.html file me save kar do.
+
+
+---
+
+🔐 Password Protected Video HTML
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Locked Video</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background: black;
+      color: white;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      padding-top: 80px;
+    }
+    input, button {
+      padding: 10px;
+      font-size: 16px;
+      margin-top: 10px;
+      border-radius: 5px;
+      border: none;
+    }
+    button {
+      background: #00ff9d;
+      cursor: pointer;
+    }
+    video {
+      margin-top: 20px;
+      width: 90%;
+      max-width: 350px;
+    }
+  </style>
+</head>
+<body>
+
+<h2>🔐 Enter Password</h2>
+
+<input type="password" id="pass" placeholder="Enter password">
+<br>
+<button onclick="unlock()">Unlock</button>
+
+<p id="msg"></p>
+
+<video id="video" controls style="display:none;">
+  <source src="VID-20251111-WA0012.mp4" type="video/mp4">
+</video>
+
+<script>
+function unlock() {
+  var userPass = document.getElementById("pass").value;
+
+  var correctPassword = "1234";   // 👈 yaha apna password change kar sakte ho
+
+  if (userPass === correctPassword) {
+    document.getElementById("video").style.display = "block";
+    document.getElementById("msg").innerHTML = "✅ Access Granted";
+  } else {
+    document.getElementById("msg").innerHTML = "❌ Wrong Password";
+  }
+}
+</script>
+
+</body>
+</html>
+
+
+---
+
+📝 Aapko kya karna hai:
+
+1. Is code ko copy karo
+
+
+2. Phone me koi bhi app se new file banao:
+
+Name rakho 👉 video.html
+
+
+
+3. Is code ko usme paste karo
+
+
+4. Password agar change karna ho to:
+
+
+
+Is line ko:
+
+var correctPassword = "1234";
+
+Yaha apna password daalo
+Jaise:
+
+var correctPassword = "piyush123";
+
+
+---
+
+Ab batao:
+
+👉 Aapka password kya rakhna hai?
+👉 File bana li video.html?
+
+Phir main next step me aapko GitHub pages ON karwana bhi karwa dunga ✅🚀
